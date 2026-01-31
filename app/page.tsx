@@ -3,7 +3,7 @@
 import AboutUs from "@/components/home/AboutUs";
 import Hero from "@/components/home/Hero";
 import PropertyGrid from "@/components/home/PropertyGrid";
-import Showcase from "@/components/home/Showcase";
+// import Showcase from "@/components/home/Showcase";
 import Testimonials from "@/components/home/Testimonials";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import Process from "@/components/Process";
@@ -14,11 +14,10 @@ import CTASection from "@/components/home/CTASection";
 export default function Home() {
   const handleNavigate = (page: string) => {
     console.log(`Navigating to ${page}`);
-    // In a real app, this might use router.push or scroll to section
   };
 
   return (
-    <div className="container mx-auto space-y-32 animate-in fade-in duration-700 pt-32">
+    <div className="container mx-auto space-y-32 animate-in fade-in duration-700 py-4 lg:py-8">
       <section id="hero">
         <Hero />
       </section>
@@ -43,9 +42,9 @@ export default function Home() {
         <AboutUs />
       </section>
 
-      <section id="showcase">
-        <Showcase />
-      </section>
+      {/* <section id="showcase"> */}
+      {/*   <Showcase /> */}
+      {/* </section> */}
 
       <section id="agents">
         <AgentsPage />

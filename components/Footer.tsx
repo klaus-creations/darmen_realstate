@@ -1,11 +1,8 @@
 
 import React from 'react';
-import { Page } from '../types';
 import { Instagram, Facebook, Twitter, Linkedin } from 'lucide-react';
 
-interface FooterProps {
-  onNavigate: (page: Page) => void;
-}
+
 
 const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   return (
@@ -28,7 +25,7 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               ))}
             </div>
           </div>
-          
+
           <div className="space-y-8">
             <h5 className="text-lg font-bold">Quick Links</h5>
             <ul className="space-y-4 text-gray-400 text-sm">
@@ -53,9 +50,9 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <h5 className="text-lg font-bold">Newsletter</h5>
             <p className="text-gray-400 text-sm">Subscribe to get the latest property updates and news.</p>
             <div className="relative">
-              <input 
-                type="email" 
-                placeholder="Email address" 
+              <input
+                type="email"
+                placeholder="Email address"
                 className="w-full bg-white/5 border border-white/10 p-4 rounded-2xl text-sm outline-none focus:border-[#C28D4E] transition-all"
               />
               <button className="absolute right-2 top-2 bottom-2 px-4 bg-[#C28D4E] rounded-xl text-xs font-bold hover:bg-[#A6753D] transition-all">

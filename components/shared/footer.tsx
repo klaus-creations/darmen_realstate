@@ -13,7 +13,7 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-16">
           <div className="space-y-8 col-span-1 lg:col-span-1">
             <div className="flex items-center cursor-pointer" onClick={() => onNavigate('home')}>
-              <span className="text-3xl font-black tracking-tighter text-white">HOUSIFY</span>
+              <span className="text-3xl font-black tracking-tighter text-white">Darmen Realstate</span>
               <div className="w-2 h-2 rounded-full bg-[#C28D4E] ml-1 mt-2"></div>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
